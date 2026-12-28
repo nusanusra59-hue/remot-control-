@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566685837167",
+    "project_id": "control-68251",
+    "storage_bucket": "control-68251.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566685837167:android:54eada8d8e07462eab6a9a",
+        "android_client_info": {
+          "package_name": "com.smartremote.companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPo6Spn79qfOjPg2DC6dd8OfKo1mnR0FE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
