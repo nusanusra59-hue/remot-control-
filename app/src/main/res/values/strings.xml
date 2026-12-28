@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Remote Companion</string>
+    <string name="acc_desc">Allows authorized remote support touches only during an active, user-approved support session.</string>
+</resources>
